@@ -8,5 +8,17 @@
         SELECT id, student_no, name, gender, grade, major
         FROM student
     </select>
+    <insert id="insert" parameterType="com.liukuan.studentmanagement.entity.Student"
+            useGeneratedKeys="true"
+            keyProperty="id">
+        INSERT INTO student (student_no, name, gender, grade, major)
+        VALUES (#{studentNo}, #{name}, #{gender}, #{grade}, #{major})
+    </insert>
+    
+    <select id="findByStudentNo" resultType="com.liukuan.studentmanagement.entity.Student">
+        SELECT id, student_no, name, gender, grade, major
+        FROM student
+        WHERE student_no = #{studentNo}
+    </select>
 
 </mapper>

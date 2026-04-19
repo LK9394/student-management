@@ -9,4 +9,8 @@ import com.liukuan.studentmanagement.entity.Student;
 @Mapper
 public interface StudentMapper {
     List<Student> findAll();
+
+	int insert(Student student);
+
+	Student findByStudentNo(String studentNo);
 }

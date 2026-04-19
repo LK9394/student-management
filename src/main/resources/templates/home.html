@@ -17,6 +17,53 @@
 	        <button>退出登录</button>
 	    </a>
 	</div>
+	
+	<hr>
 
+	<div>
+	    <button id="showAddBtn" type="button">新增学生</button>
+	</div>
+
+	<div id="formBox" style="display:none;">
+	    <div>
+	        <label>学号：</label>
+	        <input type="text" id="studentNo">
+	    </div>
+
+	    <div>
+	        <label>姓名：</label>
+	        <input type="text" id="name">
+	    </div>
+
+	    <div>
+	        <label>性别：</label>
+	        <input type="text" id="gender">
+	    </div>
+
+	    <div>
+	        <label>年级：</label>
+	        <input type="text" id="grade">
+	    </div>
+
+	    <div>
+	        <label>专业：</label>
+	        <input type="text" id="major">
+	    </div>
+
+	    <div>
+	        <button id="submitAddBtn" type="button">提交新增</button>
+	    </div>
+	</div>
+
+	<div id="resultBox" style="display:none; margin-top:20px; border:1px solid #4caf50; padding:12px; width:360px;">
+	    <p id="resultMsg" style="color:green;"></p>
+	    <p>ID：<span id="resultId"></span></p>
+	    <p>学号：<span id="resultStudentNo"></span></p>
+	    <p>姓名：<span id="resultName"></span></p>
+	    <p>性别：<span id="resultGender"></span></p>
+	    <p>年级：<span id="resultGrade"></span></p>
+	    <p>专业：<span id="resultMajor"></span></p>
+	</div>
+	<script src="/js/home.js"></script>
 </body>
 </html>

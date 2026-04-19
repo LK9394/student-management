@@ -6,4 +6,6 @@ import com.liukuan.studentmanagement.entity.Student;
 
 public interface StudentService {
 	List<Student> findAll();
+
+	Student add(Student student);
 }
