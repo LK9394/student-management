@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.liukuan.studentmanagement.mapper.SysUserMapper">
+
+    <select id="findByUsername" resultType="com.liukuan.studentmanagement.entity.SysUser">
+        SELECT id, username, password, nickname, enabled
+        FROM sys_user
+        WHERE username = #{username}
+    </select>
+</mapper> 
